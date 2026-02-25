@@ -1,0 +1,61 @@
+
+============================================================
+   INICIANDO CONFIGURAÇÃO DO KALI LINUX
+============================================================
+[2026-02-25 13:38:51] Script iniciado pelo usuário: kali
+
+============================================================
+   1. Coletando Informações do Sistema
+============================================================
+[2026-02-25 13:38:51] Informações salvas em 'sistema_info.txt'.
+
+============================================================
+   2. Atualizando o Sistema (Isso pode demorar)
+============================================================
+[2026-02-25 13:38:51] Executando apt update...
+[2026-02-25 13:39:15] Executando apt full-upgrade...
+[2026-02-25 13:43:18] [SUCESSO] Etapa concluída.
+[2026-02-25 13:43:18] Logs de atualização salvos em 'update_log.txt'.
+
+============================================================
+   3. Verificando Conectividade de Rede
+============================================================
+[2026-02-25 13:43:26] Diagnóstico de rede salvo em 'network_info.txt'.
+
+============================================================
+   4. Configurando Hostname e Fuso Horário
+============================================================
+[2026-02-25 13:43:26] Definindo hostname para 'kali-lab'...
+[2026-02-25 13:43:26] Definindo timezone para 'America/Sao_Paulo'...
+[2026-02-25 15:43:31] Configurações salvas em 'config_system.txt'.
+
+============================================================
+   5. Gerenciamento de Usuários e Grupos
+============================================================
+[2026-02-25 15:43:37] Grupo 'lab_group' criado.
+[2026-02-25 15:43:47] Usuário 'aluno_lab' criado com senha padrão.
+[2026-02-25 15:43:47] Detalhes salvos em 'users_groups.txt'.
+
+============================================================
+   6. Instalando Ferramentas de Laboratório
+============================================================
+[2026-02-25 15:43:47] Instalando: curl git htop vim net-tools tree
+[2026-02-25 15:44:05] [SUCESSO] Etapa concluída.
+[2026-02-25 15:44:05] Lista de ferramentas salva em 'tools_installed.txt'.
+
+============================================================
+   7. Criando Estrutura de Diretórios
+============================================================
+[2026-02-25 15:44:16] Diretório /opt/labtools criado.
+[2026-02-25 15:44:16] Diretório ~/lab_workspace criado.
+
+============================================================
+   8. Gerando a Flag de Conclusão
+============================================================
+[2026-02-25 15:44:21] Flag criada com sucesso em /etc/flag_kali.txt
+
+============================================================
+   CONFIGURAÇÃO FINALIZADA
+============================================================
+[2026-02-25 15:44:21] Todos os passos foram executados.
+[2026-02-25 15:44:21] Verifique o arquivo 'setup_log.txt' para detalhes.

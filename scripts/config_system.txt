@@ -1,0 +1,2 @@
+Hostname configurado: kali-lab
+Timezone configurado: America/Sao_Paulo
