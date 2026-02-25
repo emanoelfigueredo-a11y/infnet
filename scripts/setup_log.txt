@@ -1,0 +1,22 @@
+
+============================================================
+   INICIANDO CONFIGURAÇÃO DO KALI LINUX
+============================================================
+[2026-02-25 11:49:26] Script iniciado pelo usuário: kali
+
+============================================================
+   1. Coletando Informações do Sistema
+============================================================
+[2026-02-25 11:49:26] Informações salvas em 'sistema_info.txt'.
+
+============================================================
+   2. Atualizando o Sistema (Isso pode demorar)
+============================================================
+[2026-02-25 11:49:26] Executando apt update...
+[2026-02-25 11:49:32] Executando apt full-upgrade...
+[2026-02-25 11:49:37] [ERRO] Houve uma falha na etapa anterior.
+[2026-02-25 11:49:37] Logs de atualização salvos em 'update_log.txt'.
+
+============================================================
+   3. Verificando Conectividade de Rede
+============================================================

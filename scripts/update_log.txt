@@ -1,0 +1,4 @@
+sudo: unable to resolve host kali-lab: Name or service not known
+sudo: a password is required
+sudo: unable to resolve host kali-lab: Name or service not known
+sudo: a password is required

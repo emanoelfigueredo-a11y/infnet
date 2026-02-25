@@ -1,0 +1,6 @@
+--- Versão do Sistema ---
+PRETTY_NAME="Kali GNU/Linux Rolling"
+--- Kernel ---
+6.18.9+kali-amd64
+--- Data da Instalação/Configuração ---
+Wed Feb 25 11:49:26 AM -03 2026

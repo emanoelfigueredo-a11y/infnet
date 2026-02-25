@@ -13,10 +13,31 @@ USUARIO_LAB="aluno_lab"
 GRUPO_LAB="lab_group"
 SENHA_PADRAO="kali123"
 
+# --- VERIFICAÇÃO DE SEGURANÇA ---
+# É preciso verificar se esse script foi executado no diretório correto
+DIRETORIO_AUTORIZADO="/home/kali/lab_workspace/scripts"
+
+DIRETORIO_ATUAL="$(pwd)"
+if [ "$DIRETORIO_ATUAL" != "/home/kali/lab_workspace/scripts" ]; then
+    echo "============================================================"
+    echo "⛔⛔⛔ ERRO DE SEGURANÇA: LOCAL DE EXECUÇÃO INVÁLIDO ⛔⛔⛔"
+    echo "============================================================"
+    echo "O script foi bloqueado para evitar criação de arquivos em local errado."
+    echo ""
+    echo "Requisito: O script DEVE ser executado dentro da pasta: '$PASTA_AUTORIZADA'"
+    echo "Local atual detectado: '$PASTA_ATUAL'"
+    echo ""
+    echo "SOLUÇÃO:"
+    echo "1. Crie a pasta correta: mkdir $PASTA_AUTORIZADA"
+    echo "2. Mova o script para lá: mv setup_kali.sh $PASTA_AUTORIZADA/"
+    echo "3. Entre na pasta e execute: cd $PASTA_AUTORIZADA && ./setup_kali.sh"
+    echo "============================================================"
+    exit 1
+fi
+# --- FUNÇÕES AUXILIARES ---
+
 # Esse comando limpa o log antigo se ele existir, para começar do zero
 > "$ARQUIVO_LOG"
-
-# --- FUNÇÕES AUXILIARES ---
 
 log_msg() {
     local mensagem="$1"
@@ -177,3 +198,4 @@ print_header "CONFIGURAÇÃO FINALIZADA"
 log_msg "Todos os passos foram executados."
 log_msg "Verifique o arquivo '$ARQUIVO_LOG' para detalhes."
 echo ""
+

@@ -1,0 +1,10 @@
+Para restaurar o ambiente, basta ir no diretorio
+~/lab_backups e usar algum zip compactado desse 
+lugar para restaurar a versao daquele backup
+
+Para descompactar use o comando:
+tar -xzvf [arquivo]
+
+
+
+
