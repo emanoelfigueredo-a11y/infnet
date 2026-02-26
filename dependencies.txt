@@ -1,0 +1,22 @@
+Lista de dependencias para o ambiente do laboratorio (TP1 PB):
+
+1. Infraestrutura:
+- Maquina Virtual com suporte a snapshots
+- Interface de rede configurada como Host-only ou NAT interna
+
+2. Ferramentas exigidas no Kali:
+- nmap
+- net-tools
+- curl
+- ssh
+- tar
+- git
+- jq
+- rsync
+
+3. Utilitarios de sistema utilizados nos scripts:
+- ufw (para o firewall)
+- logrotate (para os logs da sentinela)
+- sha256sum (para validar o backup)
+- nativos do linux: ps, ss, bash
+

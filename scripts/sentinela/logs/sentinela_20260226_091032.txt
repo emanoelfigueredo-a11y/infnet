@@ -1,0 +1,44 @@
+=== INÍCIO DA COLETA: 20260226_091032 ===
+
+--- Processos Ativos (Top 10 CPU) ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+65532       1479  2.0  1.9 1386360 152732 ?      Ssl  08:59   0:13 /nodejs/bin/node /juice-shop/build/app.js
+root         957  1.4  1.9 478940 156136 tty7    Ssl+ 08:59   0:09 /usr/lib/xorg/Xorg :0 -seat seat0 -auth /var/run/lightdm/root/:0 -nolisten tcp vt7 -novtswitch
+kali        1711  0.6  0.0 215580  3368 ?        Sl   08:59   0:04 /usr/bin/VBoxClient --draganddrop
+root         945  0.4  0.6 1712856 52748 ?       Ssl  08:59   0:03 /usr/bin/containerd
+kali        3037  0.4  0.8 801560 66264 ?        Sl   09:01   0:02 /usr/bin/qterminal
+kali        1782  0.4  1.6 671772 132260 ?       Sl   08:59   0:02 xfwm4
+kali        1851  0.4  1.1 339672 93060 ?        Sl   08:59   0:02 /usr/lib/x86_64-linux-gnu/xfce4/panel/wrapper-2.0 /usr/lib/x86_64-linux-gnu/xfce4/panel/plugins/libcpugraph.so 13 25165836 cpugraph CPU Graph Graphical representation of the CPU load
+root         111  0.3  0.0      0     0 ?        I    08:59   0:02 [kworker/0:2-events]
+root         972  0.2  1.1 1939188 94480 ?       Ssl  08:59   0:01 /usr/sbin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+kali        1853  0.2  0.3 272816 29604 ?        Sl   08:59   0:01 /usr/lib/x86_64-linux-gnu/xfce4/panel/wrapper-2.0 /usr/lib/x86_64-linux-gnu/xfce4/panel/plugins/libgenmon.so 15 25165838 genmon Generic Monitor Show output of a command.
+
+--- Sockets/Portas em Escuta ---
+Netid State  Recv-Q Send-Q Local Address:Port  Peer Address:Port
+tcp   LISTEN 0      4096         0.0.0.0:3000       0.0.0.0:*   
+tcp   LISTEN 0      4096       127.0.0.1:37201      0.0.0.0:*   
+tcp   LISTEN 0      4096            [::]:3000          [::]:*   
+
+--- Status de Serviços Críticos (Systemd) ---
+  UNIT                           LOAD   ACTIVE SUB     DESCRIPTION
+  accounts-daemon.service        loaded active running Accounts Service
+  colord.service                 loaded active running Manage, Install and Generate Color Profiles
+  containerd.service             loaded active running containerd container runtime
+  cron.service                   loaded active running Regular background program processing daemon
+  dbus.service                   loaded active running D-Bus System Message Bus
+  docker.service                 loaded active running Docker Application Container Engine
+  getty@tty1.service             loaded active running Getty on tty1
+  haveged.service                loaded active running Entropy Daemon based on the HAVEGE algorithm
+  lightdm.service                loaded active running Light Display Manager
+  NetworkManager.service         loaded active running Network Manager
+  polkit.service                 loaded active running Authorization Manager
+  rtkit-daemon.service           loaded active running RealtimeKit Scheduling Policy Service
+  systemd-journald.service       loaded active running Journal Service
+  systemd-logind.service         loaded active running User Login Management
+  systemd-udevd.service          loaded active running Rule-based Manager for Device Events and Files
+  systemd-userdbd.service        loaded active running User Database Manager
+  udisks2.service                loaded active running Disk Manager
+  upower.service                 loaded active running Daemon for power management
+  user@1000.service              loaded active running User Manager for UID 1000
+
+=== FIM DA COLETA ===

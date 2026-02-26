@@ -1,0 +1,14 @@
+Controles de Rede Aplicados para Isolamento:
+
+1. Camada de Virtualização:
+   - Adaptador principal da VM configurado para "Host-Only" (isolado da rede externa do host).
+
+2. Camada de Sistema Operacional (Firewall - UFW):
+   - Tráfego de saída negado por padrão.
+   - Tráfego liberado estritamente para sub-redes do laboratório.
+   
+   Comandos de referência aplicados:
+   sudo ufw default deny outgoing
+   sudo ufw default deny incoming
+   sudo ufw enable
+

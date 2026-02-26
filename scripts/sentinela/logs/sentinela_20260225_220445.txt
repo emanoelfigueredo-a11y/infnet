@@ -1,0 +1,44 @@
+=== INÍCIO DA COLETA: 20260225_220445 ===
+
+--- Processos Ativos (Top 10 CPU) ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+65532       1423  1.6  2.0 1388872 160056 ?      Ssl  21:08   0:54 /nodejs/bin/node /juice-shop/build/app.js
+root         905  1.0  2.2 496068 175092 tty7    Ssl+ 21:08   0:36 /usr/lib/xorg/Xorg :0 -seat seat0 -auth /var/run/lightdm/root/:0 -nolisten tcp vt7 -novtswitch
+kali        2671  0.8  5.8 3124088 460840 ?      Sl   21:09   0:28 /usr/lib/firefox-esr/firefox-esr
+kali        1656  0.6  0.0 215580  3384 ?        Sl   21:08   0:20 /usr/bin/VBoxClient --draganddrop
+kali        1727  0.3  1.6 674164 134644 ?       Sl   21:08   0:12 xfwm4
+kali        1796  0.3  1.2 340016 95584 ?        Sl   21:08   0:11 /usr/lib/x86_64-linux-gnu/xfce4/panel/wrapper-2.0 /usr/lib/x86_64-linux-gnu/xfce4/panel/plugins/libcpugraph.so 13 25165836 cpugraph CPU Graph Graphical representation of the CPU load
+kali        2923  0.3  3.1 2771732 248748 ?      Sl   21:09   0:11 /usr/lib/firefox-esr/firefox-esr -contentproc -isForBrowser -prefsHandle 0:40935 -prefMapHandle 1:271782 -jsInitHandle 2:242716 -parentBuildID 20260106170501 -sandboxReporter 3 -chrootClient 4 -ipcHandle 5 -initialChannelId {eca2adc8-ba7c-4f3c-aaeb-939f2d3b431c} -parentPid 2671 -crashReporter 6 -crashHelper 7 -greomni /usr/lib/firefox-esr/omni.ja -appomni /usr/lib/firefox-esr/browser/omni.ja -appDir /usr/lib/firefox-esr/browser 6 tab
+root         895  0.2  0.6 1769428 52392 ?       Ssl  21:08   0:09 /usr/bin/containerd
+kali        1798  0.2  0.3 272816 29464 ?        Sl   21:08   0:07 /usr/lib/x86_64-linux-gnu/xfce4/panel/wrapper-2.0 /usr/lib/x86_64-linux-gnu/xfce4/panel/plugins/libgenmon.so 15 25165838 genmon Generic Monitor Show output of a command.
+root       10226  0.1  0.0      0     0 ?        I    21:23   0:04 [kworker/1:0-events]
+
+--- Sockets/Portas em Escuta ---
+Netid State  Recv-Q Send-Q Local Address:Port  Peer Address:Port
+tcp   LISTEN 0      4096       127.0.0.1:44713      0.0.0.0:*   
+tcp   LISTEN 0      4096         0.0.0.0:3000       0.0.0.0:*   
+tcp   LISTEN 0      4096            [::]:3000          [::]:*   
+
+--- Status de Serviços Críticos (Systemd) ---
+  UNIT                           LOAD   ACTIVE SUB     DESCRIPTION
+  accounts-daemon.service        loaded active running Accounts Service
+  colord.service                 loaded active running Manage, Install and Generate Color Profiles
+  containerd.service             loaded active running containerd container runtime
+  cron.service                   loaded active running Regular background program processing daemon
+  dbus.service                   loaded active running D-Bus System Message Bus
+  docker.service                 loaded active running Docker Application Container Engine
+  getty@tty1.service             loaded active running Getty on tty1
+  haveged.service                loaded active running Entropy Daemon based on the HAVEGE algorithm
+  lightdm.service                loaded active running Light Display Manager
+  NetworkManager.service         loaded active running Network Manager
+  pcscd.service                  loaded active running PC/SC Smart Card Daemon
+  polkit.service                 loaded active running Authorization Manager
+  rtkit-daemon.service           loaded active running RealtimeKit Scheduling Policy Service
+  systemd-journald.service       loaded active running Journal Service
+  systemd-logind.service         loaded active running User Login Management
+  systemd-udevd.service          loaded active running Rule-based Manager for Device Events and Files
+  systemd-userdbd.service        loaded active running User Database Manager
+  udisks2.service                loaded active running Disk Manager
+  upower.service                 loaded active running Daemon for power management
+
+=== FIM DA COLETA ===

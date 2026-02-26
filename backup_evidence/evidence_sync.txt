@@ -1,0 +1,8 @@
+Sincronização de evidências configurada via rsync.
+
+Comando utilizado para backup local seguro (mantendo permissões e timestamps):
+rsync -aP --delete ~/lab_workspace/evidence/ ~/lab_workspace/backup_evidence/
+
+* A flag -a (archive) preserva as permissões, donos e tempos.
+* A flag -P mostra o progresso.
+* A flag --delete garante que arquivos apagados na origem também sejam removidos do backup.
