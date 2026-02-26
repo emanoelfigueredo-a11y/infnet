@@ -1,0 +1,2 @@
+Tipo de Rede: Host-Only
+Nome da interface: eth0

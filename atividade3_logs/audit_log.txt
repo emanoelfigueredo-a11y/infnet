@@ -1,0 +1,2 @@
+auditor:x:1004:1004:,,,:/home/auditor:/bin/bash
+conta criada em: Wed Feb 25 08:25:47 PM -03 2026

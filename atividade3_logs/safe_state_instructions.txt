@@ -1,0 +1,12 @@
+INSTRUÇÕES DE RESTAURAÇÃO DE ESTADO SEGURO
+
+1. Desligue a Máquina Virtual Kali Linux.
+2. Abra o Gerenciador do VirtualBox no Windows.
+3. Selecione a VM Kali.
+4. Clique em "Snapshots" (ou ícone da câmera).
+5. Se houver um snapshot chamado "Atividade3", clique nele e escolha "Restaurar".
+6. Caso não exista, crie um novo snapshot agora com o nome "Baseline Seguro".
+
+Ou use o github
+git clone https://github.com/emanoelfigueredo-a11y/infnet.git na branch Atividade2
+
